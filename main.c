@@ -26,6 +26,7 @@ int main(void) {
         scanf ("%d", &opcao);
 
 
+
         switch (opcao) {                                    //esse é o switch central das opções de plantas
             case 1:                                         //plantas frutíferas
                 do {                                        //while das opcoes de plantas frutiferas
@@ -149,6 +150,109 @@ int main(void) {
                 }while (op_frut != 0);
                 break;
 
+            case 2:
+                do {
+                    printf ("\n[1] AGRIÃO\n");
+                    printf ("[2] SALSÃO\n");
+                    printf ("[3] ESPINAFRE\n");
+                    printf ("[4] ALFACE\n");
+                    printf ("[5] ABÓBORA\n");
+                    printf ("[0] Voltar\n");
+                    printf ("Escolha uma opcao:");
+                    scanf ("%d", &op_hort);
+
+                    switch (op_hort) {
+                        case 1:
+                            printf ("\n AGRIÃO\n"
+                                    "Características: Planta de folhas verdes e sabor levemente picante.\n"
+                                    "Cultivo: Prefere solo úmido e boa iluminação.\n"
+                                    "Utilidade: Utilizado em saladas, sopas e sucos.\n"
+                                    "Curiosidade: O agrião é uma planta que se desenvolve muito bem perto da água.\n");
+                           do {
+                               printf ("[1] Voltar\n");
+                               scanf ("%d", &x);
+                                   if (x == 1) {
+                                       x = 1;
+                                   }else{
+                                       printf ("Opção inválida \n");
+                                   }
+                           }while (x != 1);
+                            break;
+
+                        case 2:
+                            printf ("\n SALSÃO\n"
+                                    "Características: Planta de folhas verdes e talos compridos e crocantes.\n"
+                                    "Cultivo: Precisa de solo fértil, umidade e boa iluminação.\n"
+                                    "Utilidade: Utilizado em saladas, sopas e temperos.\n"
+                                    "Curiosidade: O salsão também é conhecido como aipo.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        case 3:
+                            printf ("\nESPINAFRE\n"
+                                    "Características: Planta de folhas verdes e macias.\n"
+                                    "Cultivo: Prefere clima ameno e solo rico em nutrientes.\n"
+                                    "Utilidade: Utilizado em saladas, refogados e outras receitas.\n"
+                                    "Curiosidade: O espinafre é rico em ferro e vitaminas.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        case 4:
+                            printf ("\n ALFACE\n"
+                                    "Características: Planta de folhas verdes, macias e agrupadas.\n"
+                                    "Cultivo: Prefere clima ameno, solo fértil e regas frequentes.\n"
+                                    "Utilidade: Muito utilizada em saladas e sanduíches.\n"
+                                    "Curiosidade: Existem variedades de alface com folhas verdes e roxas.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        case 5:
+                            printf ("\n ABÓBORA\n"
+                                    "Características: Planta rasteira ou trepadeira, com folhas grandes e frutos volumosos.\n"
+                                    "Cultivo: Necessita de bastante sol e solo rico em nutrientes.\n"
+                                    "Utilidade: Utilizada em sopas, doces e diversas receitas.\n"
+                                    "Curiosidade: Algumas variedades de abóbora podem atingir tamanhos enormes.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        default:
+                            printf("\n Opção inválida \n");
+                            break;
+                    }
+                }while (op_hort != 0);
+                break;
 
             case 0:
                 opcao = 0;
