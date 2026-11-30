@@ -8,7 +8,7 @@ int main(void) {
     SetConsoleCP(65001);
 
     int opcao, op_frut, op_hort, op_ervas;
-    int x, y = 0;
+    int x = 0;
 
     opcao = -1;
 
@@ -252,6 +252,92 @@ int main(void) {
                             break;
                     }
                 }while (op_hort != 0);
+                break;
+
+                case 3:
+                do {
+                    printf ("\n[1] SALSINHA\n");
+                    printf ("[2] CEBOLINHA\n");
+                    printf ("[3] MANJERICÃO\n");
+                    printf ("[4] HORTELÃ\n");
+                    printf ("[0] Voltar\n");
+                    printf ("Escolha uma opcao:");
+                    scanf ("%d", &op_ervas);
+
+                    switch (op_ervas) {
+                        case 1:
+                            printf ("\n SALSINHA\n"
+                                    "Características: Planta de folhas verdes, pequenas e aromáticas.\n"
+                                    "Cultivo: Desenvolve-se bem com sol moderado e solo úmido.\n"
+                                    "Utilidade: Utilizada para temperar e decorar alimentos.\n"
+                                    "Curiosidade: A salsinha é rica em vitamina C.\n");
+                           do {
+                               printf ("[1] Voltar\n");
+                               scanf ("%d", &x);
+                                   if (x == 1) {
+                                       x = 1;
+                                   }else{
+                                       printf ("Opção inválida \n");
+                                   }
+                           }while (x != 1);
+                            break;
+
+                        case 2:
+                            printf ("\n CEBOLINHA\n"
+                                    "Características: Planta de folhas verdes, finas e compridas.\n"
+                                    "Cultivo: Precisa de sol e regas regulares.\n"
+                                    "Utilidade: Utilizada como tempero em diversos pratos.\n"
+                                    "Curiosidade: A cebolinha pertence à mesma família do alho e da cebola.\n ");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        case 3:
+                            printf ("\n MANJERICÃO\n"
+                                    "Características: Planta aromática, com folhas verdes e cheiro marcante.\n"
+                                    "Cultivo: Gosta de bastante sol e solo bem drenado.\n"
+                                    "Utilidade: Utilizado em molhos, massas e temperos.\n"
+                                    "Curiosidade: É um dos principais ingredientes do molho pesto.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        case 4:
+                            printf ("\n HORTELÃ\n"
+                                    "Características: Planta aromática, com folhas verdes e cheiro refrescante.\n"
+                                    "Cultivo: Prefere solo úmido e boa iluminação.\n"
+                                    "Utilidade: Utilizada em chás, sucos e receitas.\n"
+                                    "Curiosidade: Seu aroma refrescante vem de substâncias naturais presentes nas folhas.\n");
+                            do {
+                                printf ("[1] Voltar\n");
+                                scanf ("%d", &x);
+                                if (x == 1) {
+                                    x = 1;
+                                }else{
+                                    printf ("Opção inválida \n");
+                                }
+                            }while (x != 1);
+                            break;
+
+                        default:
+                            printf("\n Opção inválida \n");
+                            break;
+                    }
+                }while (op_ervas != 0);
                 break;
 
             case 0:
